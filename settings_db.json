@@ -1,0 +1,925 @@
+{
+ "format": "etalon-settings-db",
+ "version": 1,
+ "updated": "2026-12-09",
+ "modules": {
+  "7D0": {
+   "name": "SYNC 3 (APIM)",
+   "applies": "SYNC 3 v3.4; поля можуть відрізнятися залежно від року блоку, моделі й регіону",
+   "source": "CyanLabs, Sync 3 APIM As-Built Database (cyanlabs.net/asbuilt-db/sync3-apim), застосовно до SYNC 3 v3.4",
+   "fields": [
+    {
+     "id": "dsp",
+     "line": "7D0-01-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Smart DSP (процесор звуку)",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "aam",
+     "line": "7D0-01-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "AAM (зовнішній підсилювач)",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "sdars",
+     "line": "7D0-01-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "SiriusXM (супутникове радіо)",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "rsem",
+     "line": "7D0-01-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Екрани для задніх пасажирів",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "pdc_display",
+     "line": "7D0-01-01",
+     "pos": "1.2",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Показ парктроніків на екрані",
+     "on": "увімкнено",
+     "off": "вимкнено"
+    },
+    {
+     "id": "illum_foe",
+     "line": "7D0-01-01",
+     "pos": "1.2",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Підсвітка, стратегія",
+     "on": "FoE (Європа)",
+     "off": "FNA (Північна Америка)"
+    },
+    {
+     "id": "fader_hidden",
+     "line": "7D0-01-01",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Баланс «перед/зад» у меню звуку",
+     "on": "немає",
+     "off": "є"
+    },
+    {
+     "id": "aapm_off",
+     "line": "7D0-01-01",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "AAPM (Android Auto)",
+     "on": "вимкнено",
+     "off": "увімкнено",
+     "note": "На Fusion Івана тут «вимкнено», а Android Auto працює (09.12.2026) — на цій прошивці поле, схоже, не діє."
+    },
+    {
+     "id": "bmt_unique",
+     "line": "7D0-01-01",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Тембр (бас/середні/високі)",
+     "on": "окремо для кожного джерела",
+     "off": "однаковий для всіх"
+    },
+    {
+     "id": "push_start",
+     "line": "7D0-01-01",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Запалювання",
+     "on": "кнопка Start",
+     "off": "ключ"
+    },
+    {
+     "id": "dual_tuner",
+     "line": "7D0-01-01",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Тюнер",
+     "on": "подвійний",
+     "off": "один"
+    },
+    {
+     "id": "rhd",
+     "line": "7D0-01-01",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Кермо",
+     "on": "праворуч",
+     "off": "ліворуч"
+    },
+    {
+     "id": "dab",
+     "line": "7D0-01-01",
+     "pos": "2.4",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Цифрове радіо DAB",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "single_zone",
+     "line": "7D0-01-01",
+     "pos": "2.4",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Клімат, зони",
+     "on": "одна зона",
+     "off": "дві зони"
+    },
+    {
+     "id": "swas_abs",
+     "line": "7D0-01-01",
+     "pos": "2.4",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Датчик кута керма",
+     "on": "абсолютний",
+     "off": "відносний"
+    },
+    {
+     "id": "hd_radio",
+     "line": "7D0-01-01",
+     "pos": "2.4",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "HD Radio",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "ican_diag",
+     "line": "7D0-01-01",
+     "pos": "3.1",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Діагностика I-CAN",
+     "on": "увімкнено",
+     "off": "вимкнено"
+    },
+    {
+     "id": "smart_auto",
+     "line": "7D0-01-01",
+     "pos": "3.1",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Розумний автоклімат",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "my_temp",
+     "line": "7D0-01-01",
+     "pos": "3.1",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "MyTemp",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "rds",
+     "line": "7D0-01-01",
+     "pos": "3.1",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Ринок радіо",
+     "on": "RDS (Європа, Азія, Пд. Америка)",
+     "off": "без RDS (Північна Америка)"
+    },
+    {
+     "id": "rear_climate",
+     "line": "7D0-01-01",
+     "pos": "3.2",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Задній клімат",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "hsw",
+     "line": "7D0-01-01",
+     "pos": "3.2",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Підігрів керма в меню",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "seat_hmi",
+     "line": "7D0-01-01",
+     "pos": "3.2",
+     "digits": 1,
+     "mask": 3,
+     "kind": "enum",
+     "title": "Сидіння в меню",
+     "options": {
+      "0": "немає",
+      "1": "лише підігрів",
+      "2": "підігрів і вентиляція",
+      "3": "підігрів, 3 рівні"
+     }
+    },
+    {
+     "id": "brand",
+     "line": "7D0-01-02",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 12,
+     "kind": "enum",
+     "title": "Марка",
+     "options": {
+      "0": "Ford",
+      "1": "резерв",
+      "2": "Lincoln",
+      "3": "заставка на вибір"
+     }
+    },
+    {
+     "id": "hev",
+     "line": "7D0-01-02",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Гібрид",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "usb_ostd_off",
+     "line": "7D0-01-02",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "USB OSTD",
+     "on": "вимкнено",
+     "off": "увімкнено"
+    },
+    {
+     "id": "usb2",
+     "line": "7D0-01-02",
+     "pos": "1.2",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Другий USB",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "nav",
+     "line": "7D0-01-02",
+     "pos": "1.2",
+     "digits": 1,
+     "mask": 6,
+     "kind": "enum",
+     "title": "Навігація",
+     "options": {
+      "0": "немає",
+      "1": "Telenav",
+      "2": "NNG (зовнішня)",
+      "3": "Telenav (зовнішня)"
+     },
+     "note": "Навігацію вмикати лише на блоці з навігацією: апаратно інший блок, інакше будуть помилки."
+    },
+    {
+     "id": "rear_efp",
+     "line": "7D0-01-02",
+     "pos": "1.2",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Задня панель керування",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "no_sd",
+     "line": "7D0-01-02",
+     "pos": "1.3",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Слот SD-карти",
+     "on": "немає",
+     "off": "є"
+    },
+    {
+     "id": "speed_limit_off",
+     "line": "7D0-01-02",
+     "pos": "1.3",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Обмеження швидкості на екрані",
+     "on": "вимкнено",
+     "off": "увімкнено"
+    },
+    {
+     "id": "ssv",
+     "line": "7D0-01-02",
+     "pos": "1.3",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Старт-стоп",
+     "on": "є",
+     "off": "немає"
+    },
+    {
+     "id": "manual_trans",
+     "line": "7D0-01-02",
+     "pos": "1.3",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Коробка",
+     "on": "механіка",
+     "off": "автомат"
+    },
+    {
+     "id": "ecall_eu",
+     "line": "7D0-01-02",
+     "pos": "1.4",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Стратегія eCall",
+     "on": "Європа (CGEA 1.3 / C1MCA)",
+     "off": "Пн. Америка (CGEA 1.2)"
+    },
+    {
+     "id": "yards",
+     "line": "7D0-01-02",
+     "pos": "1.4",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Одиниці відстані",
+     "on": "милі/ярди",
+     "off": "милі/фути"
+    },
+    {
+     "id": "ambient",
+     "line": "7D0-01-02",
+     "pos": "1.4",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Підсвітка салону (ambient) у меню",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "keypad",
+     "line": "7D0-01-02",
+     "pos": "1.4",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Меню кодового замка дверей",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "fuel",
+     "line": "7D0-01-02",
+     "pos": "2.1",
+     "digits": 1,
+     "mask": 12,
+     "kind": "enum",
+     "title": "Паливо",
+     "options": {
+      "0": "бензин",
+      "1": "дизель",
+      "2": "газ (CNG)",
+      "3": "електро (BEV)"
+     }
+    },
+    {
+     "id": "swac",
+     "line": "7D0-01-02",
+     "pos": "2.1",
+     "digits": 1,
+     "mask": 3,
+     "kind": "enum",
+     "title": "Кнопки на кермі",
+     "options": {
+      "0": "немає",
+      "1": "варіант C (гучність, PTT…)",
+      "2": "варіант A (режим, пошук…)",
+      "3": "резерв"
+     }
+    },
+    {
+     "id": "mmi",
+     "line": "7D0-01-02",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Значок режиму обдуву",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "manual_climate",
+     "line": "7D0-01-02",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Тип клімату",
+     "on": "ручний",
+     "off": "автоматичний"
+    },
+    {
+     "id": "no_surround",
+     "line": "7D0-01-02",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Об'ємний звук",
+     "on": "немає",
+     "off": "є"
+    },
+    {
+     "id": "nav_intel",
+     "line": "7D0-01-02",
+     "pos": "2.2",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Формат навігації на панелі",
+     "on": "Intel",
+     "off": "Motorola"
+    },
+    {
+     "id": "phev",
+     "line": "7D0-01-02",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Плагін-гібрид (PHEV)",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "recirc_icon",
+     "line": "7D0-01-02",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Значок рециркуляції",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "ford_works",
+     "line": "7D0-01-02",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Ford Works",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "front_camera",
+     "line": "7D0-01-02",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Передня камера",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "dm6",
+     "line": "7D0-01-02",
+     "pos": "2.4",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Екран DM6",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "bladders",
+     "line": "7D0-01-02",
+     "pos": "2.4",
+     "digits": 1,
+     "mask": 6,
+     "kind": "enum",
+     "title": "Подушки масажу в сидінні",
+     "options": {
+      "0": "9",
+      "1": "3",
+      "2": "7",
+      "3": "11"
+     }
+    },
+    {
+     "id": "ext_cd",
+     "line": "7D0-01-02",
+     "pos": "2.4",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Зовнішній CD",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "cgea13",
+     "line": "7D0-01-02",
+     "pos": "3.1",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Електроархітектура",
+     "on": "CGEA 1.3",
+     "off": "CGEA 1.2 або C1MCA"
+    },
+    {
+     "id": "heated_ws",
+     "line": "7D0-01-02",
+     "pos": "3.1",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Підігрів лобового скла",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "rear_climate_type",
+     "line": "7D0-01-02",
+     "pos": "3.1",
+     "digits": 1,
+     "mask": 3,
+     "kind": "enum",
+     "title": "Тип заднього клімату",
+     "options": {
+      "0": "ручний без режиму потоку",
+      "1": "ручний з режимом потоку",
+      "2": "автомат",
+      "3": "лише вентилятор"
+     }
+    },
+    {
+     "id": "country",
+     "line": "7D0-02-01",
+     "pos": "1.1",
+     "digits": 4,
+     "mask": 65535,
+     "kind": "enum",
+     "title": "Код країни",
+     "options": {},
+     "note": "Зміна коду країни зачіпає інші функції (911 Assist, SiriusXM, геолокацію) — Etalon його не змінює.",
+     "readonly": true
+    },
+    {
+     "id": "vehicle_style",
+     "line": "7D0-02-01",
+     "pos": "2.3",
+     "digits": 2,
+     "mask": 255,
+     "kind": "enum",
+     "title": "Кузов у камері",
+     "options": {
+      "0": "немає",
+      "1": "седан",
+      "2": "кабріолет/купе",
+      "3": "пікап",
+      "4": "SUV/кросовер",
+      "5": "фургон",
+      "6": "хетчбек"
+     }
+    },
+    {
+     "id": "deep_sleep",
+     "line": "7D0-02-02",
+     "pos": "2.1",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Глибокий сон",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "revel",
+     "line": "7D0-02-02",
+     "pos": "2.1",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Аудіосистема Revel",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "pdca_cimca",
+     "line": "7D0-02-02",
+     "pos": "2.1",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Архітектура парктроніків",
+     "on": "C1MCA",
+     "off": "CGEA 1.3"
+    },
+    {
+     "id": "tcu",
+     "line": "7D0-02-02",
+     "pos": "2.1",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Модем (TCU)",
+     "on": "є",
+     "off": "немає"
+    },
+    {
+     "id": "wheel_tick",
+     "line": "7D0-03-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 15,
+     "kind": "enum",
+     "title": "Частота сигналу коліс",
+     "options": {
+      "0": "20 мс (типово SYNC 3)",
+      "1": "30 мс",
+      "2": "40 мс (типово SYNC 2)",
+      "3": "50 мс",
+      "4": "60 мс",
+      "5": "70 мс",
+      "6": "80 мс"
+     }
+    },
+    {
+     "id": "gps_mount",
+     "line": "7D0-03-01",
+     "pos": "1.2",
+     "digits": 1,
+     "mask": 15,
+     "kind": "enum",
+     "title": "Антена GPS",
+     "options": {
+      "0": "на даху",
+      "1": "під панеллю, скло без підігріву",
+      "2": "під панеллю, скло з підігрівом",
+      "3": "на склі без підігріву",
+      "4": "на склі з підігрівом"
+     }
+    },
+    {
+     "id": "hybrid_vehicle",
+     "line": "7D0-03-01",
+     "pos": "1.3",
+     "digits": 2,
+     "mask": 255,
+     "kind": "enum",
+     "title": "Гібрид / електро",
+     "options": {
+      "0": "звичайний (не гібрид)",
+      "1": "C-Max Hybrid",
+      "2": "Focus Electric",
+      "3": "Mondeo/Fusion Hybrid",
+      "4": "MKZ Hybrid",
+      "5": "Aviator",
+      "6": "Explorer",
+      "7": "Escape/Kuga",
+      "8": "Corsair"
+     }
+    },
+    {
+     "id": "drivetrain",
+     "line": "7D0-03-01",
+     "pos": "2.3",
+     "digits": 2,
+     "mask": 255,
+     "kind": "enum",
+     "title": "Привід",
+     "options": {
+      "0": "передній",
+      "1": "задній",
+      "2": "повний (AWD)",
+      "3": "4WD",
+      "4": "Dually 2WD",
+      "5": "Dually 4WD"
+     }
+    },
+    {
+     "id": "climate_manual",
+     "line": "7D0-04-01",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Клімат на екрані",
+     "on": "ручний",
+     "off": "автомат"
+    },
+    {
+     "id": "fan_rep_off",
+     "line": "7D0-04-01",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Показ вентилятора",
+     "on": "вимкнено",
+     "off": "увімкнено"
+    },
+    {
+     "id": "temp_rep_off",
+     "line": "7D0-04-01",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Показ температури",
+     "on": "вимкнено",
+     "off": "увімкнено"
+    },
+    {
+     "id": "sbt_off",
+     "line": "7D0-04-01",
+     "pos": "2.3",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Температура в рядку стану",
+     "on": "вимкнено",
+     "off": "увімкнено"
+    },
+    {
+     "id": "adas",
+     "line": "7D0-04-02",
+     "pos": "1.1",
+     "digits": 2,
+     "mask": 255,
+     "kind": "enum",
+     "title": "Electronic Horizon",
+     "options": {
+      "0": "вимкнено",
+      "1": "лише інформація",
+      "2": "неактивний + повороти/ухили",
+      "3": "активний (без поворотів/ухилів)",
+      "4": "активний з поворотами/ухилами"
+     }
+    },
+    {
+     "id": "parking",
+     "line": "7D0-04-02",
+     "pos": "1.3",
+     "digits": 2,
+     "mask": 255,
+     "kind": "enum",
+     "title": "Парктроніки",
+     "options": {
+      "0": "немає",
+      "1": "задні, 4 датчики",
+      "2": "задні й передні, 8",
+      "3": "передні й задні + SAPP (екран Пн. Америки)",
+      "4": "задній SAPP (Пн. Америка)",
+      "5": "передні й задні + SAPP (екран Європи)",
+      "6": "задній SAPP (Європа)",
+      "7": "12 датчиків, APA + SAPP + PPA + POA",
+      "8": "APA Lite (до 10 датчиків, лише паралельне)",
+      "9": "APA Lite Plus (10 датчиків, паралельне й виїзд)",
+      "A": "APACSI (12 датчиків)",
+      "B": "FAPA (12 датчиків)"
+     }
+    },
+    {
+     "id": "int_gyro",
+     "line": "7D0-06-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 8,
+     "kind": "bool",
+     "title": "Вбудований гіроскоп",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "gyro_bus",
+     "line": "7D0-06-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 4,
+     "kind": "bool",
+     "title": "Гіроскоп на шині",
+     "on": "так",
+     "off": "ні"
+    },
+    {
+     "id": "ambient_single",
+     "line": "7D0-06-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 2,
+     "kind": "bool",
+     "title": "Підсвітка салону",
+     "on": "один колір",
+     "off": "Pantone (багато кольорів)"
+    },
+    {
+     "id": "reverse_new",
+     "line": "7D0-06-01",
+     "pos": "1.1",
+     "digits": 1,
+     "mask": 1,
+     "kind": "bool",
+     "title": "Сигнал заднього ходу",
+     "on": "новий",
+     "off": "старий (legacy)"
+    }
+   ]
+  }
+ },
+ "presets": [
+  {
+   "id": "apim_pdc_display_off",
+   "module": "7D0",
+   "title": "Немає парктроніків: вимкнути їх показ",
+   "why": "U0159 — SYNC 3 не бачить блок допомоги паркуванню. У Fusion 2013–2020 цей блок вбудований у BCM; якщо датчиків немає, показ можна вимкнути. Кандидат, перевіряється на машині.",
+   "source": "CyanLabs, Sync 3 APIM As-Built Database (cyanlabs.net/asbuilt-db/sync3-apim), застосовно до SYNC 3 v3.4; CyanLabs Community: «2013 MKZ Hybrid SYNC 3 conversion»",
+   "set": {
+    "pdc_display": 0,
+    "parking": 0
+   },
+   "fixes": [
+    "7D0:U0159"
+   ]
+  },
+  {
+   "id": "apim_single_zone",
+   "module": "7D0",
+   "title": "Однозонний клімат",
+   "why": "У SYNC 3 записано двозонний клімат, а в машині однозонний.",
+   "source": "CyanLabs, Sync 3 APIM As-Built Database (cyanlabs.net/asbuilt-db/sync3-apim), застосовно до SYNC 3 v3.4",
+   "set": {
+    "single_zone": 1
+   }
+  }
+ ]
+}
