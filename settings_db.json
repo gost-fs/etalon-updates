@@ -1,11 +1,11 @@
 {
  "format": "etalon-settings-db",
- "version": 4,
- "updated": "2026-12-10",
+ "version": 5,
+ "updated": "2026-12-13",
  "modules": {
   "7D0": {
    "name": "SYNC 3 (APIM)",
-   "applies": "SYNC 3 v3.4; поля можуть відрізнятися залежно від року блоку, моделі й регіону",
+   "applies": "Будь-який Ford або Lincoln із SYNC 3 v3.0–3.4 (Fusion, Escape, Edge, Explorer, F-150, Mustang тощо); Etalon перевіряє, що рядки блоку мають форму SYNC 3, інакше розшифровку не показує",
    "source": "CyanLabs, Sync 3 APIM As-Built Database (cyanlabs.net/asbuilt-db/sync3-apim), застосовно до SYNC 3 v3.4",
    "fields": [
     {
@@ -18,7 +18,9 @@
      "title": "Smart DSP (процесор звуку)",
      "on": "так",
      "off": "ні",
-     "note": "Перевірено на Fusion 3FA6P0H77HR126204 (10.12.2026): увімкнення без підсилювача Sony дає U0238 (немає зв'язку з аудіоблоком «D»)."
+     "note": "Перевірено на Fusion 3FA6P0H77HR126204 (10.12.2026): увімкнення без підсилювача Sony дає U0238 (немає зв'язку з аудіоблоком «D»).",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "aam",
@@ -29,7 +31,9 @@
      "kind": "bool",
      "title": "AAM (зовнішній підсилювач)",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "sdars",
@@ -40,7 +44,9 @@
      "kind": "bool",
      "title": "SiriusXM (супутникове радіо)",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "rsem",
@@ -51,7 +57,9 @@
      "kind": "bool",
      "title": "Екрани для задніх пасажирів",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "pdc_display",
@@ -63,7 +71,9 @@
      "title": "Показ парктроніків на екрані",
      "on": "увімкнено",
      "off": "вимкнено",
-     "note": "Перевірено на Fusion 3FA6P0H77HR126204 (10.12.2026): машина без парктроніків, вимкнення показу прибрало U0159."
+     "note": "Перевірено на Fusion 3FA6P0H77HR126204 (10.12.2026): машина без парктроніків, вимкнення показу прибрало U0159.",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "illum_foe",
@@ -74,7 +84,8 @@
      "kind": "bool",
      "title": "Підсвітка, стратегія",
      "on": "FoE (Європа)",
-     "off": "FNA (Північна Америка)"
+     "off": "FNA (Північна Америка)",
+     "group": "config"
     },
     {
      "id": "fader_hidden",
@@ -85,7 +96,9 @@
      "kind": "bool",
      "title": "Баланс «перед/зад» у меню звуку",
      "on": "немає",
-     "off": "є"
+     "off": "є",
+     "group": "feature",
+     "inactive": "1"
     },
     {
      "id": "aapm_off",
@@ -97,7 +110,8 @@
      "title": "AAPM (Android Auto)",
      "on": "вимкнено",
      "off": "увімкнено",
-     "note": "На Fusion Івана тут «вимкнено», а Android Auto працює (09.12.2026) — на цій прошивці поле, схоже, не діє."
+     "note": "На Fusion Івана тут «вимкнено», а Android Auto працює (09.12.2026) — на цій прошивці поле, схоже, не діє.",
+     "group": "config"
     },
     {
      "id": "bmt_unique",
@@ -108,7 +122,8 @@
      "kind": "bool",
      "title": "Тембр (бас/середні/високі)",
      "on": "окремо для кожного джерела",
-     "off": "однаковий для всіх"
+     "off": "однаковий для всіх",
+     "group": "config"
     },
     {
      "id": "push_start",
@@ -119,7 +134,8 @@
      "kind": "bool",
      "title": "Запалювання",
      "on": "кнопка Start",
-     "off": "ключ"
+     "off": "ключ",
+     "group": "config"
     },
     {
      "id": "dual_tuner",
@@ -130,7 +146,8 @@
      "kind": "bool",
      "title": "Тюнер",
      "on": "подвійний",
-     "off": "один"
+     "off": "один",
+     "group": "config"
     },
     {
      "id": "rhd",
@@ -141,7 +158,8 @@
      "kind": "bool",
      "title": "Кермо",
      "on": "праворуч",
-     "off": "ліворуч"
+     "off": "ліворуч",
+     "group": "config"
     },
     {
      "id": "dab",
@@ -152,7 +170,9 @@
      "kind": "bool",
      "title": "Цифрове радіо DAB",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "single_zone",
@@ -163,7 +183,8 @@
      "kind": "bool",
      "title": "Клімат, зони",
      "on": "одна зона",
-     "off": "дві зони"
+     "off": "дві зони",
+     "group": "config"
     },
     {
      "id": "swas_abs",
@@ -174,7 +195,8 @@
      "kind": "bool",
      "title": "Датчик кута керма",
      "on": "абсолютний",
-     "off": "відносний"
+     "off": "відносний",
+     "group": "config"
     },
     {
      "id": "hd_radio",
@@ -185,7 +207,9 @@
      "kind": "bool",
      "title": "HD Radio",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "ican_diag",
@@ -196,7 +220,8 @@
      "kind": "bool",
      "title": "Діагностика I-CAN",
      "on": "увімкнено",
-     "off": "вимкнено"
+     "off": "вимкнено",
+     "group": "config"
     },
     {
      "id": "smart_auto",
@@ -207,7 +232,9 @@
      "kind": "bool",
      "title": "Розумний автоклімат",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "my_temp",
@@ -218,7 +245,9 @@
      "kind": "bool",
      "title": "MyTemp",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "rds",
@@ -229,7 +258,8 @@
      "kind": "bool",
      "title": "Ринок радіо",
      "on": "RDS (Європа, Азія, Пд. Америка)",
-     "off": "без RDS (Північна Америка)"
+     "off": "без RDS (Північна Америка)",
+     "group": "config"
     },
     {
      "id": "rear_climate",
@@ -240,7 +270,9 @@
      "kind": "bool",
      "title": "Задній клімат",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "hsw",
@@ -251,7 +283,9 @@
      "kind": "bool",
      "title": "Підігрів керма в меню",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "seat_hmi",
@@ -266,7 +300,9 @@
       "1": "лише підігрів",
       "2": "підігрів і вентиляція",
       "3": "підігрів, 3 рівні"
-     }
+     },
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "brand",
@@ -281,7 +317,8 @@
       "1": "резерв",
       "2": "Lincoln",
       "3": "заставка на вибір"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "hev",
@@ -292,7 +329,8 @@
      "kind": "bool",
      "title": "Гібрид",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "config"
     },
     {
      "id": "usb_ostd_off",
@@ -303,7 +341,8 @@
      "kind": "bool",
      "title": "USB OSTD",
      "on": "вимкнено",
-     "off": "увімкнено"
+     "off": "увімкнено",
+     "group": "config"
     },
     {
      "id": "usb2",
@@ -314,7 +353,9 @@
      "kind": "bool",
      "title": "Другий USB",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "nav",
@@ -330,7 +371,9 @@
       "2": "NNG (зовнішня)",
       "3": "Telenav (зовнішня)"
      },
-     "note": "Навігацію вмикати лише на блоці з навігацією: апаратно інший блок, інакше будуть помилки."
+     "note": "Навігацію вмикати лише на блоці з навігацією: апаратно інший блок, інакше будуть помилки.",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "rear_efp",
@@ -341,7 +384,9 @@
      "kind": "bool",
      "title": "Задня панель керування",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "no_sd",
@@ -352,7 +397,8 @@
      "kind": "bool",
      "title": "Слот SD-карти",
      "on": "немає",
-     "off": "є"
+     "off": "є",
+     "group": "config"
     },
     {
      "id": "speed_limit_off",
@@ -363,7 +409,9 @@
      "kind": "bool",
      "title": "Обмеження швидкості на екрані",
      "on": "вимкнено",
-     "off": "увімкнено"
+     "off": "увімкнено",
+     "group": "feature",
+     "inactive": "1"
     },
     {
      "id": "ssv",
@@ -374,7 +422,8 @@
      "kind": "bool",
      "title": "Старт-стоп",
      "on": "є",
-     "off": "немає"
+     "off": "немає",
+     "group": "config"
     },
     {
      "id": "manual_trans",
@@ -385,7 +434,8 @@
      "kind": "bool",
      "title": "Коробка",
      "on": "механіка",
-     "off": "автомат"
+     "off": "автомат",
+     "group": "config"
     },
     {
      "id": "ecall_eu",
@@ -396,7 +446,8 @@
      "kind": "bool",
      "title": "Стратегія eCall",
      "on": "Європа (CGEA 1.3 / C1MCA)",
-     "off": "Пн. Америка (CGEA 1.2)"
+     "off": "Пн. Америка (CGEA 1.2)",
+     "group": "config"
     },
     {
      "id": "yards",
@@ -407,7 +458,8 @@
      "kind": "bool",
      "title": "Одиниці відстані",
      "on": "милі/ярди",
-     "off": "милі/фути"
+     "off": "милі/фути",
+     "group": "config"
     },
     {
      "id": "ambient",
@@ -418,7 +470,9 @@
      "kind": "bool",
      "title": "Підсвітка салону (ambient) у меню",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "keypad",
@@ -429,7 +483,9 @@
      "kind": "bool",
      "title": "Меню кодового замка дверей",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "fuel",
@@ -444,7 +500,8 @@
       "1": "дизель",
       "2": "газ (CNG)",
       "3": "електро (BEV)"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "swac",
@@ -459,7 +516,8 @@
       "1": "варіант C (гучність, PTT…)",
       "2": "варіант A (режим, пошук…)",
       "3": "резерв"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "mmi",
@@ -470,7 +528,9 @@
      "kind": "bool",
      "title": "Значок режиму обдуву",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "feature",
+     "inactive": "0"
     },
     {
      "id": "manual_climate",
@@ -481,7 +541,8 @@
      "kind": "bool",
      "title": "Тип клімату",
      "on": "ручний",
-     "off": "автоматичний"
+     "off": "автоматичний",
+     "group": "config"
     },
     {
      "id": "no_surround",
@@ -492,7 +553,8 @@
      "kind": "bool",
      "title": "Об'ємний звук",
      "on": "немає",
-     "off": "є"
+     "off": "є",
+     "group": "config"
     },
     {
      "id": "nav_intel",
@@ -503,7 +565,8 @@
      "kind": "bool",
      "title": "Формат навігації на панелі",
      "on": "Intel",
-     "off": "Motorola"
+     "off": "Motorola",
+     "group": "config"
     },
     {
      "id": "phev",
@@ -514,7 +577,8 @@
      "kind": "bool",
      "title": "Плагін-гібрид (PHEV)",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "config"
     },
     {
      "id": "recirc_icon",
@@ -525,7 +589,9 @@
      "kind": "bool",
      "title": "Значок рециркуляції",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "feature",
+     "inactive": "0"
     },
     {
      "id": "ford_works",
@@ -536,7 +602,8 @@
      "kind": "bool",
      "title": "Ford Works",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "config"
     },
     {
      "id": "front_camera",
@@ -547,7 +614,9 @@
      "kind": "bool",
      "title": "Передня камера",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "dm6",
@@ -558,7 +627,9 @@
      "kind": "bool",
      "title": "Екран DM6",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "bladders",
@@ -573,7 +644,8 @@
       "1": "3",
       "2": "7",
       "3": "11"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "ext_cd",
@@ -584,7 +656,9 @@
      "kind": "bool",
      "title": "Зовнішній CD",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "cgea13",
@@ -595,7 +669,8 @@
      "kind": "bool",
      "title": "Електроархітектура",
      "on": "CGEA 1.3",
-     "off": "CGEA 1.2 або C1MCA"
+     "off": "CGEA 1.2 або C1MCA",
+     "group": "config"
     },
     {
      "id": "heated_ws",
@@ -606,7 +681,9 @@
      "kind": "bool",
      "title": "Підігрів лобового скла",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "rear_climate_type",
@@ -621,7 +698,8 @@
       "1": "ручний з режимом потоку",
       "2": "автомат",
       "3": "лише вентилятор"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "country",
@@ -633,7 +711,8 @@
      "title": "Код країни",
      "options": {},
      "note": "Зміна коду країни зачіпає інші функції (911 Assist, SiriusXM, геолокацію) — Etalon його не змінює.",
-     "readonly": true
+     "readonly": true,
+     "group": "config"
     },
     {
      "id": "vehicle_style",
@@ -651,7 +730,8 @@
       "4": "SUV/кросовер",
       "5": "фургон",
       "6": "хетчбек"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "deep_sleep",
@@ -662,7 +742,8 @@
      "kind": "bool",
      "title": "Глибокий сон",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "config"
     },
     {
      "id": "revel",
@@ -673,7 +754,9 @@
      "kind": "bool",
      "title": "Аудіосистема Revel",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "pdca_cimca",
@@ -684,7 +767,8 @@
      "kind": "bool",
      "title": "Архітектура парктроніків",
      "on": "C1MCA",
-     "off": "CGEA 1.3"
+     "off": "CGEA 1.3",
+     "group": "config"
     },
     {
      "id": "tcu",
@@ -696,7 +780,9 @@
      "title": "Модем (TCU)",
      "on": "є",
      "off": "немає",
-     "note": "Перевірено на Fusion 3FA6P0H77HR126204 (10.12.2026): увімкнення без модема дає U0198 (немає зв'язку з модемом)."
+     "note": "Перевірено на Fusion 3FA6P0H77HR126204 (10.12.2026): увімкнення без модема дає U0198 (немає зв'язку з модемом).",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "wheel_tick",
@@ -714,7 +800,8 @@
       "4": "60 мс",
       "5": "70 мс",
       "6": "80 мс"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "gps_mount",
@@ -730,7 +817,8 @@
       "2": "під панеллю, скло з підігрівом",
       "3": "на склі без підігріву",
       "4": "на склі з підігрівом"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "hybrid_vehicle",
@@ -750,7 +838,8 @@
       "6": "Explorer",
       "7": "Escape/Kuga",
       "8": "Corsair"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "drivetrain",
@@ -767,7 +856,8 @@
       "3": "4WD",
       "4": "Dually 2WD",
       "5": "Dually 4WD"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "climate_manual",
@@ -778,7 +868,8 @@
      "kind": "bool",
      "title": "Клімат на екрані",
      "on": "ручний",
-     "off": "автомат"
+     "off": "автомат",
+     "group": "config"
     },
     {
      "id": "fan_rep_off",
@@ -789,7 +880,9 @@
      "kind": "bool",
      "title": "Показ вентилятора",
      "on": "вимкнено",
-     "off": "увімкнено"
+     "off": "увімкнено",
+     "group": "feature",
+     "inactive": "1"
     },
     {
      "id": "temp_rep_off",
@@ -800,7 +893,9 @@
      "kind": "bool",
      "title": "Показ температури",
      "on": "вимкнено",
-     "off": "увімкнено"
+     "off": "увімкнено",
+     "group": "feature",
+     "inactive": "1"
     },
     {
      "id": "sbt_off",
@@ -811,7 +906,9 @@
      "kind": "bool",
      "title": "Температура в рядку стану",
      "on": "вимкнено",
-     "off": "увімкнено"
+     "off": "увімкнено",
+     "group": "feature",
+     "inactive": "1"
     },
     {
      "id": "adas",
@@ -827,7 +924,8 @@
       "2": "неактивний + повороти/ухили",
       "3": "активний (без поворотів/ухилів)",
       "4": "активний з поворотами/ухилами"
-     }
+     },
+     "group": "config"
     },
     {
      "id": "parking",
@@ -850,7 +948,9 @@
       "9": "APA Lite Plus (10 датчиків, паралельне й виїзд)",
       "A": "APACSI (12 датчиків)",
       "B": "FAPA (12 датчиків)"
-     }
+     },
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "int_gyro",
@@ -861,7 +961,9 @@
      "kind": "bool",
      "title": "Вбудований гіроскоп",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "gyro_bus",
@@ -872,7 +974,9 @@
      "kind": "bool",
      "title": "Гіроскоп на шині",
      "on": "так",
-     "off": "ні"
+     "off": "ні",
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "ambient_single",
@@ -883,7 +987,8 @@
      "kind": "bool",
      "title": "Підсвітка салону",
      "on": "один колір",
-     "off": "Pantone (багато кольорів)"
+     "off": "Pantone (багато кольорів)",
+     "group": "config"
     },
     {
      "id": "reverse_new",
@@ -894,13 +999,20 @@
      "kind": "bool",
      "title": "Сигнал заднього ходу",
      "on": "новий",
-     "off": "старий (legacy)"
+     "off": "старий (legacy)",
+     "group": "config"
     }
-   ]
+   ],
+   "match": {
+    "did_len": {
+     "DE00": 10,
+     "DE01": 12
+    }
+   }
   },
   "726": {
    "name": "Кузовний блок (BCM)",
-   "applies": "Fusion 2014–2020 (CD4); для 2013 частина рядків інша",
+   "applies": "Лише Ford Fusion 2014–2020 (VIN 3FA6P0…, 10-й знак E–L); для інших моделей розташування бітів інше",
    "source": "Таблиця спільноти Ford Fusion 2013–2020 (CD4) as-built, docs.google.com/spreadsheets/d/1yax6zfhZYj2joBczEeruqKh9X5Qhee3C0ngilqwTA7E; для 2014+",
    "fields": [
     {
@@ -913,7 +1025,9 @@
      "on": "увімкнено",
      "off": "вимкнено",
      "digits": 1,
-     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "feature",
+     "inactive": "0"
     },
     {
      "id": "battery_type",
@@ -929,7 +1043,8 @@
       "12": "60 А·год, 600 A, H5",
       "15": "90 А·год, 800 A, H8"
      },
-     "note": "Має відповідати встановленому акумулятору: за ним блок керує зарядкою. У таблиці 23 варіанти, відомі лише 4. З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "Має відповідати встановленому акумулятору: за ним блок керує зарядкою. У таблиці 23 варіанти, відомі лише 4. З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "config"
     },
     {
      "id": "bms",
@@ -941,7 +1056,8 @@
      "on": "увімкнено",
      "off": "вимкнено",
      "note": "Вимкнення може збільшити витрату палива (за таблицею). З таблиці спільноти Fusion, на цій машині ще не перевірено.",
-     "digits": 1
+     "digits": 1,
+     "group": "config"
     },
     {
      "id": "auto_relock",
@@ -956,7 +1072,9 @@
       "0101010101": "увімкнено",
       "0202020202": "заблоковано в меню панелі приладів"
      },
-     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "feature",
+     "inactive": "0000000000"
     },
     {
      "id": "drl_ipc",
@@ -970,7 +1088,9 @@
       "0202020202": "не дозволено",
       "0101010101": "дозволено"
      },
-     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "feature",
+     "inactive": "0202020202"
     },
     {
      "id": "windows_close",
@@ -984,7 +1104,9 @@
       "0000000000": "вимкнено",
       "0101010101": "увімкнено"
      },
-     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "feature",
+     "inactive": "0000000000"
     },
     {
      "id": "windows_open",
@@ -998,7 +1120,9 @@
       "0000000000": "вимкнено",
       "0101010101": "увімкнено"
      },
-     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "feature",
+     "inactive": "0000000000"
     },
     {
      "id": "remote_start",
@@ -1010,7 +1134,9 @@
      "on": "увімкнено",
      "off": "вимкнено",
      "note": "Потребує брелока з кнопкою запуску. З таблиці спільноти Fusion, на цій машині ще не перевірено.",
-     "digits": 1
+     "digits": 1,
+     "group": "equipment",
+     "inactive": "0"
     },
     {
      "id": "drl_mode",
@@ -1029,13 +1155,21 @@
       "20": "дальнє світло",
       "40": "ближнє + окремі ДХВ"
      },
-     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "feature",
+     "inactive": "01"
     }
-   ]
+   ],
+   "match": {
+    "vin_prefix": [
+     "3FA6P0"
+    ],
+    "vin_year": "EFGHJKL"
+   }
   },
   "720": {
    "name": "Панель приладів (IPC)",
-   "applies": "Fusion 2014–2020 (CD4)",
+   "applies": "Лише Ford Fusion 2014–2020 (VIN 3FA6P0…, 10-й знак E–L); для інших моделей розташування бітів інше",
    "source": "Таблиця спільноти Ford Fusion 2013–2020 (CD4) as-built, docs.google.com/spreadsheets/d/1yax6zfhZYj2joBczEeruqKh9X5Qhee3C0ngilqwTA7E; для 2014+",
    "fields": [
     {
@@ -1050,9 +1184,17 @@
       "5": "показано"
      },
      "digits": 1,
-     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено."
+     "note": "З таблиці спільноти Fusion, на цій машині ще не перевірено.",
+     "group": "feature",
+     "inactive": "1"
     }
-   ]
+   ],
+   "match": {
+    "vin_prefix": [
+     "3FA6P0"
+    ],
+    "vin_year": "EFGHJKL"
+   }
   }
  },
  "presets": [
